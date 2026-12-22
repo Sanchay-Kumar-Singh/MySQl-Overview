@@ -51,3 +51,5 @@ Each SQL file contains step-by-step queries with comments explaining the operati
 I will keep updating this repository as I learn new MySQL concepts and practise more SQL queries.
 
 **Learning by writing and executing SQL queries!**
+
+<h1>By - Sanchay Kumar Singh</h1>
