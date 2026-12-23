@@ -52,4 +52,4 @@ I will keep updating this repository as I learn new MySQL concepts and practise 
 
 **Learning by writing and executing SQL queries!**
 
-<h1>By - Sanchay Kumar Singh</h1>
+<h1>By👨‍💻 - Sanchay Kumar Singh</h1>
